@@ -1,0 +1,24 @@
+{
+	"config": "flex",
+	"compilerOptions": {
+		"source-path": [
+			"src"
+		],
+		"output": "dist/interface/ModBrowser.swf",
+		"target-player": "32.0",
+		"swf-version": 19,
+		"debug": false,
+		"optimize": true,
+		"static-link-runtime-shared-libraries": true,
+		"define": [
+			{
+				"name": "CONFIG::forceTestData",
+				"value": false
+			}
+		],
+		"external-library-path": [
+			"build/externs.swc"
+		]
+	},
+	"mainClass": "ModBrowser"
+}

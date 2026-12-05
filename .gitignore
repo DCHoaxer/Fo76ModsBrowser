@@ -1,0 +1,6 @@
+# Build output and the SDK that build.sh extracts
+/build/
+/dist/
+/xScal-SDK.zip
+/swf/build/
+/swf/dist/

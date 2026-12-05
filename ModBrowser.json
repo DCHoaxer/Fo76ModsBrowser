@@ -1,0 +1,22 @@
+{
+	// Adds the MODS entry to the main menu.
+	"enabled": true,
+	// Mods per request and rows in the window, 1 to 50.
+	"pageSize": 15,
+	// First sort when the window opens: endorsements, downloads, updatedAt or createdAt.
+	"defaultSort": "endorsements",
+	// Includes mods that Nexus Mods marks as adult content.
+	"showAdult": false,
+	// Minutes a saved page is used before it is requested again. 0 always requests; saved pages
+	// are still shown when the request fails.
+	"cacheMinutes": 30,
+	// Downloads the thumbnail of each mod on the page. false shows the cards without images.
+	"thumbnails": true,
+	// For testing only: a personal Nexus Mods API key (nexusmods.com -> account -> API Keys), used
+	// while no browser login is saved. Press N in the window to log in instead. Stored as plain text
+	// here; do not share this file. Leave empty to browse anonymously.
+	"apiKey": "",
+	// Where the Loader finds ModBrowser.swf, relative to the game's interface folder.
+	// The default finds interface/ModBrowser.swf in a BA2 or Data\Interface\ModBrowser.swf. Change it to test another path.
+	"swfPath": "ModBrowser.swf"
+}
