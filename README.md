@@ -3,6 +3,8 @@
 An xScal plugin for Fallout 76. It adds a BROWSE MODS entry to the main menu that lists
 Fallout 76 mods from Nexus Mods, shows their details and, with a Premium account, installs them.
 
+![Mods Browser](screenshot.png)
+
 ## Install
 
 1. Copy `Fallout76_ModBrowser.dll`, `Fallout76_ModBrowser.dll.sig`, `ModBrowser.json` and
